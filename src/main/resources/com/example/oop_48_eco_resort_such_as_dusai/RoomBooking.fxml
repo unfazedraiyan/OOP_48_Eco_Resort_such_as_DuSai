@@ -1,0 +1,50 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="600.0" prefWidth="850.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.oop_48_eco_resort_such_as_dusai.RoomBookingController">
+
+    <children>
+
+        <Label layoutX="330.0" layoutY="25.0"
+               text="ROOM BOOKING"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label layoutX="80.0" layoutY="100.0" text="Booking ID:"/>
+        <TextField fx:id="bookingIdTF" layoutX="220.0" layoutY="95.0" prefWidth="200.0"/>
+
+        <Label layoutX="460.0" layoutY="100.0" text="Guest ID:"/>
+        <TextField fx:id="guestIdTF" layoutX="570.0" layoutY="95.0" prefWidth="200.0"/>
+
+        <Label layoutX="80.0" layoutY="160.0" text="Room Number:"/>
+        <TextField fx:id="roomNumberTF" layoutX="220.0" layoutY="155.0" prefWidth="200.0"/>
+
+        <Label layoutX="460.0" layoutY="160.0" text="Number of Guests:"/>
+        <TextField fx:id="numberOfGuestsTF" layoutX="570.0" layoutY="155.0" prefWidth="200.0"/>
+
+        <Label layoutX="80.0" layoutY="220.0" text="Check-in Date:"/>
+        <DatePicker fx:id="checkInDP" layoutX="220.0" layoutY="215.0" prefWidth="200.0"/>
+
+        <Label layoutX="460.0" layoutY="220.0" text="Check-out Date:"/>
+        <DatePicker fx:id="checkOutDP" layoutX="570.0" layoutY="215.0" prefWidth="200.0"/>
+
+        <Label layoutX="80.0" layoutY="280.0" text="Payment Status:"/>
+        <ComboBox fx:id="paymentStatusCB" layoutX="220.0" layoutY="275.0" prefWidth="200.0"/>
+
+        <Label layoutX="460.0" layoutY="280.0" text="Reservation Status:"/>
+        <ComboBox fx:id="reservationStatusCB" layoutX="570.0" layoutY="275.0" prefWidth="200.0"/>
+
+        <Button layoutX="330.0" layoutY="370.0"
+                text="Book Room"
+                onAction="#bookRoomButtonOA"
+                prefWidth="150.0"/>
+
+        <Button layoutX="330.0" layoutY="440.0"
+                text="Back to Dashboard"
+                onAction="#backToDashboardButtonOA"
+                prefWidth="150.0"/>
+
+    </children>
+</AnchorPane>

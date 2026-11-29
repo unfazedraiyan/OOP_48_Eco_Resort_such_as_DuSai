@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.ReservationManagementController">
+
+    <children>
+
+        <Label layoutX="370.0" layoutY="25.0" style="-fx-font-size: 24px; -fx-font-weight: bold;" text="Reservation Management" />
+
+        <Label layoutX="70.0" layoutY="90.0" text="Booking ID" />
+        <TextField fx:id="bookingIdTF" layoutX="220.0" layoutY="85.0" prefWidth="250.0" />
+
+        <Label layoutX="530.0" layoutY="90.0" text="Guest ID" />
+        <TextField fx:id="guestIdTF" layoutX="680.0" layoutY="85.0" prefWidth="250.0" />
+
+        <Label layoutX="70.0" layoutY="145.0" text="Room Number" />
+        <TextField fx:id="roomNumberTF" layoutX="220.0" layoutY="140.0" prefWidth="250.0" />
+
+        <Label layoutX="530.0" layoutY="145.0" text="Number of Guests" />
+        <TextField fx:id="numberOfGuestsTF" layoutX="680.0" layoutY="140.0" prefWidth="250.0" />
+
+        <Label layoutX="70.0" layoutY="200.0" text="Check-in Date" />
+        <DatePicker fx:id="checkInDP" layoutX="220.0" layoutY="195.0" prefWidth="250.0" />
+
+        <Label layoutX="530.0" layoutY="200.0" text="Check-out Date" />
+        <DatePicker fx:id="checkOutDP" layoutX="680.0" layoutY="195.0" prefWidth="250.0" />
+
+        <Label layoutX="70.0" layoutY="255.0" text="Payment Status" />
+        <ComboBox fx:id="paymentStatusCB" layoutX="220.0" layoutY="250.0" prefWidth="250.0" promptText="Select Payment Status" />
+
+        <Label layoutX="530.0" layoutY="255.0" text="Reservation Status" />
+        <ComboBox fx:id="reservationStatusCB" layoutX="680.0" layoutY="250.0" prefWidth="250.0" promptText="Select Reservation Status" />
+
+        <Button layoutX="120.0" layoutY="310.0" mnemonicParsing="false" onAction="#addReservationButtonOA" prefWidth="140.0" text="Add Reservation" />
+
+        <Button layoutX="300.0" layoutY="310.0" mnemonicParsing="false" onAction="#updateReservationButtonOA" prefWidth="150.0" text="Update Reservation" />
+
+        <Button layoutX="490.0" layoutY="310.0" mnemonicParsing="false" onAction="#cancelReservationButtonOA" prefWidth="150.0" text="Cancel Reservation" />
+
+        <Button layoutX="690.0" layoutY="310.0" mnemonicParsing="false" onAction="#clearButtonOA" prefWidth="100.0" text="Clear" />
+
+        <Label layoutX="70.0" layoutY="370.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Reservation List" />
+
+        <TableView fx:id="reservationTable" layoutX="70.0" layoutY="410.0" prefHeight="200.0" prefWidth="849.0">
+
+            <columns>
+
+                <TableColumn fx:id="bookingIdTC" prefWidth="130.0" text="Booking ID" />
+
+                <TableColumn fx:id="guestIdTC" prefWidth="120.0" text="Guest ID" />
+
+                <TableColumn fx:id="roomNumberTC" prefWidth="120.0" text="Room Number" />
+
+                <TableColumn fx:id="checkInTC" prefWidth="140.0" text="Check-in" />
+
+                <TableColumn fx:id="checkOutTC" prefWidth="140.0" text="Check-out" />
+
+                <TableColumn fx:id="reservationStatusTC" prefWidth="200.0" text="Reservation Status" />
+
+            </columns>
+
+        </TableView>
+
+        <Button layoutX="400.0" layoutY="635.0" mnemonicParsing="false" onAction="#backToDashboardButtonOA" prefWidth="180.0" text="Back to Dashboard" />
+
+    </children>
+</AnchorPane>
