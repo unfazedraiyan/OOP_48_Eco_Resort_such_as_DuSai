@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.owner.ManagementReportsController">
+   <children>
+      <TextArea fx:id="previewTA" layoutX="40.0" layoutY="40.0" prefHeight="350.0" prefWidth="360.0" />
+      <Label layoutX="430.0" layoutY="44.0" text="Start Date" />
+      <DatePicker fx:id="startDP" layoutX="540.0" layoutY="40.0" prefWidth="200.0" />
+      <Label layoutX="430.0" layoutY="89.0" text="End Date" />
+      <DatePicker fx:id="endDP" layoutX="540.0" layoutY="85.0" prefWidth="200.0" />
+      <CheckBox fx:id="operationalCHK" layoutX="430.0" layoutY="130.0" mnemonicParsing="false" text="Operational" />
+      <CheckBox fx:id="reservationCHK" layoutX="430.0" layoutY="160.0" mnemonicParsing="false" text="Reservations" />
+      <CheckBox fx:id="financialCHK" layoutX="430.0" layoutY="190.0" mnemonicParsing="false" text="Financial Summary" />
+      <CheckBox fx:id="feedbackCHK" layoutX="430.0" layoutY="220.0" mnemonicParsing="false" text="Guest Feedback" />
+      <Button layoutX="430.0" layoutY="260.0" mnemonicParsing="false" onAction="#loadAB" prefHeight="45.0" prefWidth="105.0" text="Load Data" wrapText="true" />
+      <Button layoutX="548.0" layoutY="260.0" mnemonicParsing="false" onAction="#generateAB" prefHeight="45.0" prefWidth="105.0" text="Generate Report" wrapText="true" />
+      <Button layoutX="666.0" layoutY="260.0" mnemonicParsing="false" onAction="#saveAB" prefHeight="45.0" prefWidth="105.0" text="Save or Export" wrapText="true" />
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>

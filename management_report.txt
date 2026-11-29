@@ -1,0 +1,13 @@
+DUSAI ECO RESORT - MANAGEMENT REPORT
+Period: 2026-10-30 to 2026-11-29
+
+OPERATIONAL
+Rooms occupied today: 5 of 10 (50%)
+
+GUEST FEEDBACK
+Feedback received: 6
+Average rating: 3.8 / 5
+Resolved: 4
+Pending: 2
+
+Sample data. Replace it with your real data later.

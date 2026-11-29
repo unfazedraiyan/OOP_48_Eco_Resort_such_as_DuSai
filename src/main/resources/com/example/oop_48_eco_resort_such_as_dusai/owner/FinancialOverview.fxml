@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.owner.FinancialOverviewController">
+   <children>
+      <TableView fx:id="incomeTV" layoutX="40.0" layoutY="40.0" prefHeight="170.0" prefWidth="360.0">
+        <columns>
+          <TableColumn fx:id="incomesourceCOL" prefWidth="178.0" text="Income Source" />
+          <TableColumn fx:id="incomeamountCOL" prefWidth="178.0" text="Amount" />
+        </columns>
+      </TableView>
+      <TableView fx:id="expenseTV" layoutX="40.0" layoutY="225.0" prefHeight="170.0" prefWidth="360.0">
+        <columns>
+          <TableColumn fx:id="expensecategoryCOL" prefWidth="178.0" text="Expense Category" />
+          <TableColumn fx:id="expenseamountCOL" prefWidth="178.0" text="Amount" />
+        </columns>
+      </TableView>
+      <Label layoutX="430.0" layoutY="44.0" text="Start Date" />
+      <DatePicker fx:id="startDP" layoutX="540.0" layoutY="40.0" prefWidth="200.0" />
+      <Label layoutX="430.0" layoutY="89.0" text="End Date" />
+      <DatePicker fx:id="endDP" layoutX="540.0" layoutY="85.0" prefWidth="200.0" />
+      <Label layoutX="430.0" layoutY="134.0" text="Net Result" />
+      <Label fx:id="netresultLB" layoutX="540.0" layoutY="134.0" text="-" />
+      <Button layoutX="430.0" layoutY="235.0" mnemonicParsing="false" onAction="#loadAB" prefHeight="45.0" prefWidth="105.0" text="Load Summary" wrapText="true" />
+      <Button layoutX="548.0" layoutY="235.0" mnemonicParsing="false" onAction="#netresultAB" prefHeight="45.0" prefWidth="105.0" text="View Net Result" wrapText="true" />
+      <Button layoutX="666.0" layoutY="235.0" mnemonicParsing="false" onAction="#exportAB" prefHeight="45.0" prefWidth="105.0" text="Export Summary" wrapText="true" />
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>

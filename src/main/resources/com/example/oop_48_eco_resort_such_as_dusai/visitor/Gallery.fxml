@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.visitor.GalleryController">
+   <children>
+      <ListView fx:id="photoLV" layoutX="40.0" layoutY="40.0" prefHeight="235.0" prefWidth="360.0" />
+      <TextArea fx:id="captionTA" layoutX="40.0" layoutY="290.0" prefHeight="105.0" prefWidth="360.0" />
+      <Label layoutX="430.0" layoutY="44.0" text="Gallery Category" />
+      <ComboBox fx:id="categoryCB" layoutX="540.0" layoutY="40.0" prefWidth="200.0" />
+      <Button layoutX="430.0" layoutY="235.0" mnemonicParsing="false" onAction="#previousAB" prefHeight="45.0" prefWidth="105.0" text="Previous" wrapText="true" />
+      <Button layoutX="548.0" layoutY="235.0" mnemonicParsing="false" onAction="#nextAB" prefHeight="45.0" prefWidth="105.0" text="Next" wrapText="true" />
+      <Button layoutX="666.0" layoutY="235.0" mnemonicParsing="false" onAction="#videoAB" prefHeight="45.0" prefWidth="105.0" text="View Video" wrapText="true" />
+      <Button layoutX="430.0" layoutY="290.0" mnemonicParsing="false" onAction="#detailsAB" prefHeight="45.0" prefWidth="105.0" text="Gallery Details" wrapText="true" />
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>

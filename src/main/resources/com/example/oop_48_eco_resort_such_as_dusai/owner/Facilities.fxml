@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.owner.FacilitiesController">
+   <children>
+      <TableView fx:id="facilityTV" layoutX="40.0" layoutY="40.0" prefHeight="170.0" prefWidth="360.0">
+        <columns>
+          <TableColumn fx:id="facilityCOL" prefWidth="178.0" text="Facility" />
+          <TableColumn fx:id="facilitystatusCOL" prefWidth="178.0" text="Status" />
+        </columns>
+      </TableView>
+      <TableView fx:id="maintenanceTV" layoutX="40.0" layoutY="225.0" prefHeight="170.0" prefWidth="360.0">
+        <columns>
+          <TableColumn fx:id="requestCOL" prefWidth="118.0" text="Request" />
+          <TableColumn fx:id="priorityCOL" prefWidth="118.0" text="Priority" />
+          <TableColumn fx:id="requeststatusCOL" prefWidth="118.0" text="Status" />
+        </columns>
+      </TableView>
+      <Label layoutX="430.0" layoutY="44.0" text="Facility Category" />
+      <ComboBox fx:id="categoryCB" layoutX="540.0" layoutY="40.0" prefWidth="200.0" />
+      <Label layoutX="430.0" layoutY="89.0" text="Request Status" />
+      <ComboBox fx:id="statusCB" layoutX="540.0" layoutY="85.0" prefWidth="200.0" />
+      <Button layoutX="430.0" layoutY="235.0" mnemonicParsing="false" onAction="#maintenanceAB" prefHeight="45.0" prefWidth="105.0" text="Maintenance Requests" wrapText="true" />
+      <Button layoutX="548.0" layoutY="235.0" mnemonicParsing="false" onAction="#filterAB" prefHeight="45.0" prefWidth="105.0" text="Filter" wrapText="true" />
+      <Button layoutX="666.0" layoutY="235.0" mnemonicParsing="false" onAction="#exportAB" prefHeight="45.0" prefWidth="105.0" text="Export Summary" wrapText="true" />
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>

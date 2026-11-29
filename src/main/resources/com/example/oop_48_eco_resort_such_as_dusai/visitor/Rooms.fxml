@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.visitor.RoomsController">
+   <children>
+      <TableView fx:id="roomsTV" layoutX="40.0" layoutY="40.0" prefHeight="235.0" prefWidth="360.0">
+        <columns>
+          <TableColumn fx:id="categoryCOL" prefWidth="118.0" text="Category" />
+          <TableColumn fx:id="capacityCOL" prefWidth="118.0" text="Capacity" />
+          <TableColumn fx:id="priceCOL" prefWidth="118.0" text="Price" />
+        </columns>
+      </TableView>
+      <TextArea fx:id="detailsTA" layoutX="40.0" layoutY="290.0" prefHeight="105.0" prefWidth="360.0" />
+      <Label layoutX="430.0" layoutY="44.0" text="Compare With" />
+      <ComboBox fx:id="compareCB" layoutX="540.0" layoutY="40.0" prefWidth="200.0" />
+      <Button layoutX="430.0" layoutY="235.0" mnemonicParsing="false" onAction="#amenitiesAB" prefHeight="45.0" prefWidth="105.0" text="View Amenities" wrapText="true" />
+      <Button layoutX="548.0" layoutY="235.0" mnemonicParsing="false" onAction="#photosAB" prefHeight="45.0" prefWidth="105.0" text="Room Photos" wrapText="true" />
+      <Button layoutX="666.0" layoutY="235.0" mnemonicParsing="false" onAction="#compareAB" prefHeight="45.0" prefWidth="105.0" text="Compare Rooms" wrapText="true" />
+      <Button layoutX="430.0" layoutY="290.0" mnemonicParsing="false" onAction="#policiesAB" prefHeight="45.0" prefWidth="105.0" text="Room Policies" wrapText="true" />
+      <Button layoutX="548.0" layoutY="290.0" mnemonicParsing="false" onAction="#inquiryAB" prefHeight="45.0" prefWidth="105.0" text="Make an Inquiry" wrapText="true" />
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>

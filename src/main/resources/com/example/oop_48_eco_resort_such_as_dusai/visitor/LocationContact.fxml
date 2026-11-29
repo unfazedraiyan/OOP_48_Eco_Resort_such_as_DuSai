@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.visitor.LocationContactController">
+   <children>
+      <TextArea fx:id="addressTA" layoutX="40.0" layoutY="40.0" prefHeight="350.0" prefWidth="360.0" />
+      <Label layoutX="430.0" layoutY="44.0" text="Contact Method" />
+      <ComboBox fx:id="contactmethodCB" layoutX="540.0" layoutY="40.0" prefWidth="200.0" />
+      <Label layoutX="430.0" layoutY="89.0" text="Phone" />
+      <Label fx:id="phoneLB" layoutX="540.0" layoutY="89.0" text="-" />
+      <Label layoutX="430.0" layoutY="129.0" text="Email" />
+      <Label fx:id="emailLB" layoutX="540.0" layoutY="129.0" text="-" />
+      <Button layoutX="430.0" layoutY="235.0" mnemonicParsing="false" onAction="#directionsAB" prefHeight="45.0" prefWidth="105.0" text="Get Directions" wrapText="true" />
+      <Button layoutX="548.0" layoutY="235.0" mnemonicParsing="false" onAction="#travelAB" prefHeight="45.0" prefWidth="105.0" text="Travel Information" wrapText="true" />
+      <Button layoutX="666.0" layoutY="235.0" mnemonicParsing="false" onAction="#contactAB" prefHeight="45.0" prefWidth="105.0" text="Show Contact" wrapText="true" />
+      <Button layoutX="430.0" layoutY="290.0" mnemonicParsing="false" onAction="#inquiryAB" prefHeight="45.0" prefWidth="105.0" text="Send an Inquiry" wrapText="true" />
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.owner.OwnerDashboardController">
+   <children>
+      <Button layoutX="59.0" layoutY="94.0" mnemonicParsing="false" onAction="#statusAB" prefHeight="68.0" prefWidth="124.0" text="Resort Status" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="250.0" layoutY="94.0" mnemonicParsing="false" onAction="#reservationsAB" prefHeight="68.0" prefWidth="124.0" text="Reservations" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="446.0" layoutY="94.0" mnemonicParsing="false" onAction="#financialAB" prefHeight="68.0" prefWidth="124.0" text="Financial Overview" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="633.0" layoutY="94.0" mnemonicParsing="false" onAction="#feedbackAB" prefHeight="68.0" prefWidth="124.0" text="Guest Feedback" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="59.0" layoutY="279.0" mnemonicParsing="false" onAction="#staffAB" prefHeight="68.0" prefWidth="124.0" text="Staff Overview" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="250.0" layoutY="279.0" mnemonicParsing="false" onAction="#facilitiesAB" prefHeight="68.0" prefWidth="124.0" text="Facilities and Maintenance" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="446.0" layoutY="279.0" mnemonicParsing="false" onAction="#marketingAB" prefHeight="68.0" prefWidth="124.0" text="Marketing Performance" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="633.0" layoutY="279.0" mnemonicParsing="false" onAction="#reportsAB" prefHeight="68.0" prefWidth="124.0" text="Management Reports" wrapText="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="705.0" layoutY="394.0" mnemonicParsing="false" onAction="#backAB" text="Back" />
+   </children>
+</AnchorPane>
