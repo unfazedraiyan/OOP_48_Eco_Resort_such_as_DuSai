@@ -1,0 +1,93 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="600.0" prefWidth="850.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.oop_48_eco_resort_such_as_dusai.FoodOrderingController">
+
+    <children>
+
+        <Label layoutX="330.0" layoutY="25.0"
+               text="FOOD ORDERING"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label layoutX="100.0" layoutY="100.0" text="Order ID:"/>
+        <TextField fx:id="orderIdTF"
+                   layoutX="230.0" layoutY="95.0"
+                   prefWidth="200.0"/>
+
+        <Label layoutX="470.0" layoutY="100.0" text="Guest ID:"/>
+        <TextField fx:id="guestIdTF"
+                   layoutX="580.0" layoutY="95.0"
+                   prefWidth="180.0"/>
+
+        <Label layoutX="100.0" layoutY="160.0" text="Food Item:"/>
+        <ComboBox fx:id="foodItemCB"
+                  layoutX="230.0" layoutY="155.0"
+                  prefWidth="200.0"/>
+
+        <Label layoutX="470.0" layoutY="160.0" text="Quantity:"/>
+        <TextField fx:id="quantityTF"
+                   layoutX="580.0" layoutY="155.0"
+                   prefWidth="180.0"/>
+
+        <Label layoutX="100.0" layoutY="220.0" text="Order Date:"/>
+        <DatePicker fx:id="orderDateDP"
+                    layoutX="230.0" layoutY="215.0"
+                    prefWidth="200.0"/>
+
+        <Label layoutX="470.0" layoutY="220.0" text="Order Status:"/>
+        <ComboBox fx:id="orderStatusCB"
+                  layoutX="580.0" layoutY="215.0"
+                  prefWidth="180.0"/>
+
+        <Label layoutX="100.0" layoutY="280.0" text="Total Price:"/>
+        <TextField fx:id="totalPriceTF"
+                   layoutX="230.0" layoutY="275.0"
+                   prefWidth="200.0"/>
+
+        <Button layoutX="230.0" layoutY="350.0"
+                text="Place Order"
+                onAction="#placeOrderButtonOA"
+                prefWidth="150.0"/>
+
+        <Button layoutX="470.0" layoutY="350.0"
+                text="Clear"
+                onAction="#clearButtonOA"
+                prefWidth="120.0"/>
+
+        <Label layoutX="330.0" layoutY="430.0"
+               text="Food Order Information"
+               style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <TableView fx:id="foodOrderTable"
+                   layoutX="100.0" layoutY="465.0"
+                   prefWidth="650.0" prefHeight="90.0">
+
+            <columns>
+                <TableColumn fx:id="orderIdTC"
+                             text="Order ID" prefWidth="100.0"/>
+
+                <TableColumn fx:id="foodItemTC"
+                             text="Food Item" prefWidth="150.0"/>
+
+                <TableColumn fx:id="quantityTC"
+                             text="Quantity" prefWidth="100.0"/>
+
+                <TableColumn fx:id="totalPriceTC"
+                             text="Total Price" prefWidth="150.0"/>
+
+                <TableColumn fx:id="orderStatusTC"
+                             text="Status" prefWidth="150.0"/>
+            </columns>
+
+        </TableView>
+
+        <Button layoutX="330.0" layoutY="565.0"
+                text="Back to Dashboard"
+                onAction="#backToDashboardButtonOA"
+                prefWidth="180.0"/>
+
+    </children>
+</AnchorPane>

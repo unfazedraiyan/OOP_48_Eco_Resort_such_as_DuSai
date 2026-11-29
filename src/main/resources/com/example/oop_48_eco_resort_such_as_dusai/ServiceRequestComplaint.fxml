@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="919.0" prefWidth="1068.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_48_eco_resort_such_as_dusai.ServiceRequestComplaintController">
+
+    <children>
+
+        <Label layoutX="350.0" layoutY="20.0" style="-fx-font-size: 24px; -fx-font-weight: bold;" text="Service Request &amp; Complaint Management" />
+
+        <!-- Service Request Section -->
+
+        <Label layoutX="50.0" layoutY="80.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Service Request Information" />
+
+        <Label layoutX="50.0" layoutY="130.0" text="Request ID" />
+        <TextField fx:id="requestIdTF" layoutX="160.0" layoutY="125.0" prefWidth="250.0" />
+
+        <Label layoutX="550.0" layoutY="130.0" text="Guest ID" />
+        <TextField fx:id="guestIdTF" layoutX="660.0" layoutY="125.0" prefWidth="250.0" />
+
+        <Label layoutX="50.0" layoutY="185.0" text="Service Type" />
+        <ComboBox fx:id="serviceTypeCB" layoutX="160.0" layoutY="180.0" prefWidth="250.0" />
+
+        <Label layoutX="550.0" layoutY="185.0" text="Request Status" />
+        <ComboBox fx:id="requestStatusCB" layoutX="660.0" layoutY="180.0" prefWidth="250.0" />
+
+        <Label layoutX="50.0" layoutY="240.0" text="Description" />
+        <TextArea fx:id="descriptionTA" layoutX="160.0" layoutY="235.0" prefHeight="80.0" prefWidth="750.0" promptText="Enter service request details" />
+
+        <!-- Complaint Section -->
+
+        <Label layoutX="50.0" layoutY="345.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Complaint Information" />
+
+        <Label layoutX="50.0" layoutY="395.0" text="Complaint ID" />
+        <TextField fx:id="complaintIdTF" layoutX="160.0" layoutY="390.0" prefWidth="250.0" />
+
+        <Label layoutX="550.0" layoutY="395.0" text="Guest ID" />
+        <TextField fx:id="complaintGuestIdTF" layoutX="660.0" layoutY="390.0" prefWidth="250.0" />
+
+        <Label layoutX="50.0" layoutY="450.0" text="Complaint Date" />
+        <DatePicker fx:id="complaintDateDP" layoutX="160.0" layoutY="445.0" prefWidth="250.0" />
+
+        <Label layoutX="550.0" layoutY="450.0" text="Complaint Status" />
+        <ComboBox fx:id="complaintStatusCB" layoutX="660.0" layoutY="445.0" prefWidth="250.0" />
+
+        <Label layoutX="50.0" layoutY="505.0" text="Description" />
+        <TextArea fx:id="complaintDescriptionTA" layoutX="160.0" layoutY="500.0" prefHeight="80.0" prefWidth="750.0" promptText="Enter complaint details" />
+
+        <!-- Buttons -->
+
+        <Button layoutX="160.0" layoutY="605.0" onAction="#addButtonOA" prefWidth="120.0" text="Add" />
+
+        <Button layoutX="300.0" layoutY="605.0" onAction="#updateButtonOA" prefWidth="120.0" text="Update" />
+
+        <Button layoutX="440.0" layoutY="605.0" onAction="#deleteButtonOA" prefWidth="120.0" text="Delete" />
+
+        <Button layoutX="580.0" layoutY="605.0" onAction="#clearButtonOA" prefWidth="120.0" text="Clear" />
+
+        <!-- Records Table -->
+
+        <Label layoutX="50.0" layoutY="665.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Service Request &amp; Complaint Records" />
+
+        <TableView fx:id="requestComplaintTable" layoutX="50.0" layoutY="705.0" prefHeight="140.0" prefWidth="1000.0">
+
+            <columns>
+
+                <TableColumn fx:id="recordIdTC" prefWidth="140.0" text="Record ID" />
+
+                <TableColumn fx:id="recordGuestIdTC" prefWidth="140.0" text="Guest ID" />
+
+                <TableColumn fx:id="recordTypeTC" prefWidth="180.0" text="Type" />
+
+                <TableColumn fx:id="recordDateTC" prefWidth="180.0" text="Date" />
+
+                <TableColumn fx:id="recordStatusTC" prefWidth="180.0" text="Status" />
+
+            </columns>
+
+        </TableView>
+
+        <!-- Back Button -->
+
+        <Button layoutX="50.0" layoutY="860.0" onAction="#backToDashboardButtonOA" prefWidth="160.0" text="Back to Dashboard" />
+
+    </children>
+
+</AnchorPane>
